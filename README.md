@@ -45,6 +45,15 @@ Database design, queries, primary keys and foreign keys.
 
 ## 📫 Contact
 
-- GitHub: https://github.com/thokoza10
+
+
+Name: Thokoza Madondo
+Email: thokozamadondo222@gmail.com
+University Email: 22540776@live.mut.ac.za
+Phone: +27 64 844 9024
+Location: Durban, KwaZulu-Natal, South Africa
+
+GitHub: https://github.com/thokoza10
+Portfolio: https://thokoza10.github.io/practise-website/
 
 Thanks for visiting my profile!
